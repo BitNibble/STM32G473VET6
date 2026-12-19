@@ -1,0 +1,43 @@
+# Backup / temp
+*.bak
+*.log
+*.aux
+*.tmp
+*.lst
+*.list
+*.mk
+
+# Generated files
+*.cyclo
+*.d
+*.o
+*.su
+*.dep
+*.bin
+*.elf
+*.hex
+*.map
+*.lss
+*.ioc
+
+# Microchip Studio
+*.atsuo
+
+# Latex
+*.acn
+*.acnh
+*.acr
+*.acrh
+*.alg
+*.algh
+*.brf
+*.glg
+*.gls
+*.ist
+*.bbl
+*.blg
+*.glo
+*.idx
+*.out
+*.gz
+*.toc

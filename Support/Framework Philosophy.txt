@@ -1,0 +1,29 @@
+Framework:
+
+-dev() query clock, enable disable peripherals, enable disable Interrupt Handlers, enable disable certain features.
+-exe() contains hardware-independent utilities. Bit manipulation, fall threw delay, toggle, helper functions.
+-Internal MCU peripherals use the singleton template.
+-External devices use the multi instance template.
+-reg access peripheral register instance
+-get reads.
+-set configures.
+-run performs actions.
+-Drivers should follow the reference manual's procedures.
+-Application code should not manipulate peripheral registers directly.
+-Deterministic behaviour, unrecognized states are ignored and flagged.
+
+-Keep it close to the hardware.
+-Keep it consistent.
+-Make it pleasant to use.
+-Don't hide what's really happening.
+-Organize first, optimize second.
+-Build reusable pieces instead of one-off solutions.
+
+
+#if defined(__AVR__)
+    #define IO_var uint8_t
+#elif defined(STM32F4) || defined(STM32G4) || defined(__arm__)
+    #define IO_var uint32_t
+#else
+    #define IO_var uint16_t
+#endif
