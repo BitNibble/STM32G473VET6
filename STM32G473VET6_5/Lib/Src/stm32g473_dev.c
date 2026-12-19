@@ -5,6 +5,7 @@ License:  GNU General Public License
 Hardware: STM32G4 Family
 **********************************************************************/
 #include <stm32g473_dev.h>
+#include <stddef.h>
 
 /*** Hardware Peripheral Blocks (Flash-resident) ***/
 static DEV_core core_setup = {

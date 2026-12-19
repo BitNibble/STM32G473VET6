@@ -4,12 +4,13 @@ Author:   <sergio.salazar.santos@gmail.com>
 License:  GNU General Public License
 Hardware: STM32
 *****************************************/
+#include <stm32g473_tool.h>
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdarg.h>
 #include <math.h>
-#include <stm32g473_tool.h>
+
 
 /*** Define & Macro Constants ***/
 #ifndef ZERO

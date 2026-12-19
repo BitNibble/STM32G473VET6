@@ -7,9 +7,10 @@ Hardware: STM32G473VET6
 #ifndef STM32G4XX_FAMILY_H
 	#define STM32G4XX_FAMILY_H
 
-#include <stm32g473_cordic.h>
+
 #include <stm32g473_dev.h>
 #include <stm32g473_gpio.h>
+#include <stm32g473_cordic.h>
 #include <stm32g473_irq.h>
 
 /****************************************/

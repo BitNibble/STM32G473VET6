@@ -7,7 +7,6 @@ License:  GNU General Public License
 	#define CUSTOM_HAL_DEF_H
 
 #include <stdint.h>
-#include <stddef.h>
 
 #if !defined (HSE_VALUE)
 #define HSE_VALUE (8000000UL) /*!< Value of the External oscillator in Hz */
@@ -59,14 +58,14 @@ License:  GNU General Public License
 
 /*** MODER ***/
 #define GPIO_MODE_Pos                  0U
-#define GPIO_MODE                      (0x3UL << GPIO_MODE_Pos)
+#define GPIO_MODE_Msk                  (0x3UL << GPIO_MODE_Pos)
 #define MODE_INPUT                     (0x0UL << GPIO_MODE_Pos)
 #define MODE_OUTPUT                    (0x1UL << GPIO_MODE_Pos)
 #define MODE_AF                        (0x2UL << GPIO_MODE_Pos)
 #define MODE_ANALOG                    (0x3UL << GPIO_MODE_Pos)
 /*** OTYPE ***/
 #define OUTPUT_TYPE_Pos                0U
-#define OUTPUT_TYPE                    (0x1UL << OUTPUT_TYPE_Pos)
+#define OUTPUT_TYPE_Msk                (0x1UL << OUTPUT_TYPE_Pos)
 #define OUTPUT_PP                      (0x0UL << OUTPUT_TYPE_Pos)
 #define OUTPUT_OD                      (0x1UL << OUTPUT_TYPE_Pos)
 /*** OSPEED ***/
@@ -80,12 +79,12 @@ License:  GNU General Public License
 #define  GPIO_PULLDOWN                 (0x00000002U)   /*!< Pull-down activation                */
 
 #define EXTI_MODE_Pos                  0U
-#define EXTI_MODE                      (0x3UL << EXTI_MODE_Pos)
+#define EXTI_MODE_msk                  (0x3UL << EXTI_MODE_Pos)
 #define EXTI_IT                        (0x1UL << EXTI_MODE_Pos)
 #define EXTI_EVT                       (0x2UL << EXTI_MODE_Pos)
 
 #define TRIGGER_MODE_Pos               0U
-#define TRIGGER_MODE                   (0x7UL << TRIGGER_MODE_Pos)
+#define TRIGGER_MODE_Msk               (0x7UL << TRIGGER_MODE_Pos)
 #define TRIGGER_RISING                 (0x1UL << TRIGGER_MODE_Pos)
 #define TRIGGER_FALLING                (0x2UL << TRIGGER_MODE_Pos)
 
